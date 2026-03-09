@@ -1,0 +1,30 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050A15"/>
+      <stop offset="0.55" stop-color="#0B1630"/>
+      <stop offset="1" stop-color="#171433"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="180" y1="130" x2="920" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6BE8FF"/>
+      <stop offset="0.5" stop-color="#7393FF"/>
+      <stop offset="1" stop-color="#FF76C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="182" cy="98" r="160" fill="#62B9FF" opacity="0.2"/>
+  <circle cx="1060" cy="120" r="190" fill="#D285FF" opacity="0.18"/>
+  <circle cx="950" cy="560" r="230" fill="#4FD9FF" opacity="0.12"/>
+
+  <rect x="110" y="92" width="980" height="446" rx="34" fill="#091226" stroke="#6AA4FF" stroke-opacity="0.36"/>
+  <text x="170" y="182" fill="#A3C8FF" font-size="26" font-family="Sora,Segoe UI,sans-serif" letter-spacing="4">JESSIE</text>
+  <text x="170" y="250" fill="#F5F8FF" font-size="62" font-family="Fraunces,Georgia,serif">Operations &amp; Automation Builder</text>
+  <text x="170" y="302" fill="#F5F8FF" font-size="62" font-family="Fraunces,Georgia,serif">for Internal Workflows</text>
+
+  <text x="170" y="374" fill="#B6C6DF" font-size="30" font-family="Sora,Segoe UI,sans-serif">
+    Calm systems, measurable outcomes, and practical proof of work.
+  </text>
+
+  <rect x="170" y="420" width="680" height="68" rx="34" fill="#0E1B34" stroke="#6CE3FF" stroke-opacity="0.45"/>
+  <text x="206" y="462" fill="url(#ink)" font-size="30" font-family="Sora,Segoe UI,sans-serif">Python | Zapier | n8n | Workflow Design | Internal Tools</text>
+</svg>

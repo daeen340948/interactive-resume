@@ -1,0 +1,15 @@
+{
+  "name": "Daeen Fahim CV | Business Workflow Automation",
+  "short_name": "Daeen Fahim CV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050913",
+  "theme_color": "#050913",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
