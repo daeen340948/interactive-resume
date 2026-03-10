@@ -47,7 +47,7 @@ That file controls:
 - proof cards and overlays
 - proof image gallery entries
 - experience bullets + case study drawers
-- availability links and resume URL
+- availability links
 
 ## Project structure
 
@@ -57,7 +57,6 @@ That file controls:
 - `src/styles.css` - global visual system and section styling
 - `public/favicon.svg` - favicon
 - `public/og-card.svg` - social preview image
-- `public/Daeen-Fahim-Resume.pdf` - downloadable resume fallback
 
 ## Optional deploy (Vercel)
 
@@ -76,4 +75,4 @@ Use this order so improvements keep increasing hiring conversion:
 4. Monthly (15 min): refresh top hero line and week 1-2 deployment bullets based on role targets.
 5. Quarterly (20 min): add or replace one proof card with your newest real result.
 6. Quarterly (20 min): improve accessibility checks (keyboard-only navigation, reduced motion, color contrast).
-7. When ready: add real `githubUrl` and `resumeUrl` in `src/data/content.js` so buttons auto-appear.
+7. When ready: add newer proof assets and project links in `src/data/content.js` so the portfolio stays current.

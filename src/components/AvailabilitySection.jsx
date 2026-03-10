@@ -80,12 +80,6 @@ export default function AvailabilitySection() {
 
             <p className="contact-card__closing">{availability.closing}</p>
             <p className="contact-card__seal">{availability.seal}</p>
-
-            {profile.resumeUrl ? (
-              <a className="contact-card__resume" href={profile.resumeUrl} target="_blank" rel="noreferrer">
-                {profile.resumeLabel}
-              </a>
-            ) : null}
           </div>
         </div>
       </InteractiveCard>

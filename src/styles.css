@@ -2391,17 +2391,6 @@ section[id] {
   color: var(--text-soft);
 }
 
-.availability-pdf-link {
-  font-size: 0.83rem;
-  color: color-mix(in srgb, var(--text-soft) 55%, #ffffff 45%);
-  width: fit-content;
-  border-bottom: 1px solid transparent;
-}
-
-.availability-pdf-link:hover {
-  border-color: rgba(255, 255, 255, 0.28);
-}
-
 .footer {
   display: flex;
   justify-content: space-between;
@@ -4329,16 +4318,6 @@ body .wf-cinema-static__frame {
 
 .contact-card__decision p:last-child {
   color: var(--text-soft);
-}
-
-.contact-card__resume {
-  font-size: 0.88rem;
-  color: color-mix(in srgb, var(--cyan) 62%, #ffffff 38%);
-  transition: color var(--dur-fast) var(--ease-soft);
-}
-
-.contact-card__resume:hover {
-  color: #ffffff;
 }
 
 .footer {

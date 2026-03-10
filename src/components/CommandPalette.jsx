@@ -127,17 +127,6 @@ export default function CommandPalette({
         action: async () => copyText(profile.email),
       },
       {
-        id: "open-resume",
-        group: "Action",
-        label: "Open Resume PDF",
-        description: "Open the document version of the portfolio.",
-        search: "resume pdf cv",
-        disabled: !profile.resumeUrl,
-        action: () => {
-          if (profile.resumeUrl) window.open(profile.resumeUrl, "_blank", "noreferrer");
-        },
-      },
-      {
         id: "toggle-mode",
         group: "Mode",
         label: recruiterMode ? "Switch to Full Mode" : "Switch to Brief Mode",

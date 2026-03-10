@@ -17,8 +17,6 @@ export const profile = {
   githubUrl: "https://github.com/daeen340948",
   youtubeLabel: "Daeen's Vibes",
   youtubeUrl: "https://www.youtube.com/@daeenvibes",
-  resumeUrl: "/Daeen-Fahim-Resume.pdf",
-  resumeLabel: "Open resume PDF",
 };
 
 export const heroTools = [
@@ -69,13 +67,6 @@ export const heroContacts = [
     value: "@daeenvibes",
     hint: "Public-facing work",
     href: "https://www.youtube.com/@daeenvibes",
-    external: true,
-  },
-  {
-    label: "Resume",
-    value: "PDF",
-    hint: "Open document version",
-    href: "/Daeen-Fahim-Resume.pdf",
     external: true,
   },
 ];
